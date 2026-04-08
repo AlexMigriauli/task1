@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base app theme — no ActionBar so screens feel full-screen -->
+    <style name="Theme.CarShop" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#3B6FFF</item>
+        <item name="colorPrimaryVariant">#2955CC</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#F5C842</item>
+        <item name="colorOnSecondary">#000000</item>
+    </style>
+</resources>
